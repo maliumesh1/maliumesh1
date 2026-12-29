@@ -106,6 +106,8 @@ Authentication, reusable React components and Spring Boot REST APIs.
 
 <img src="https://raw.githubusercontent.com/maliumesh1/maliumesh1/output/snake-dark.svg?v=2" alt="Contribution snake"/>
 
+<img width="100%" src="https://raw.githubusercontent.com/maliumesh1/maliumesh1/output/city.svg" alt="Contribution city with streak"/>
+
 </div>
 
 ---
