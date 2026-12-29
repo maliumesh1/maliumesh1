@@ -1,6 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:4f46e5,100:7c3aed&height=220&section=header&text=Umesh%20Mali&fontSize=56&fontColor=ffffff&desc=Java%20Full%20Stack%20Developer%20%7C%20FinTech%20%26%20BFSI&descAlignY=62&animation=fadeIn" alt="Umesh Mali"/>
+<img width="100%" src="bannergh.png?v=2" alt="Umesh Mali, Software Engineer"/>
+
+<h3>🌐 <a href="https://umesh-mali.vercel.app">umesh-mali.vercel.app</a></h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=650&lines=Java+%7C+Spring+Boot+%7C+Hibernate;Building+banking+software;500%2B+DSA+problems+solved" alt="Typing introduction"/>
 
@@ -102,7 +104,7 @@ Authentication, reusable React components and Spring Boot REST APIs.
 
 <img src="https://streak-stats.demolab.com?user=maliumesh1&hide_border=true&background=0D1117&ring=8B5CF6&fire=6366F1&currStreakLabel=A78BFA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Contribution streak"/>
 
-<img src="https://raw.githubusercontent.com/maliumesh1/maliumesh1/output/snake-dark.svg" alt="Contribution snake"/>
+<img src="https://raw.githubusercontent.com/maliumesh1/maliumesh1/output/snake-dark.svg?v=2" alt="Contribution snake"/>
 
 </div>
 
@@ -114,5 +116,3 @@ Authentication, reusable React components and Spring Boot REST APIs.
 Learning: [System design, Advanced Spring Boot, Java concurrency]
 Building: [PayTrack, TUF to GitHub browser extension (planned)]
 ```
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4f46e5,100:4c1d95&height=120&section=footer" alt="Footer"/>
